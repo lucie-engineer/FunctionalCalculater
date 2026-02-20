@@ -22,16 +22,16 @@ public class Main {
         int num1 = 10;
         int num2 = 5;
 
-        System.out.println("Addition result: " +
+        System.out.println("Addition: " + num1 + " + " + num2 + " = " +
                 FunctionalCalculator.calculate(num1, num2, addition));
 
-        System.out.println("Subtraction result: " +
+        System.out.println("Subtraction: " + num1 + " - " + num2 + " = " +
                 FunctionalCalculator.calculate(num1, num2, subtraction));
 
-        System.out.println("Multiplication result: " +
+        System.out.println("Multiplication: " + num1 + " * " + num2 + " = " +
                 FunctionalCalculator.calculate(num1, num2, multiplication));
 
-        System.out.println("Division result: " +
+        System.out.println("Division: " + num1 + " / " + num2 + " = " +
                 FunctionalCalculator.calculate(num1, num2, division));
     }
 }
