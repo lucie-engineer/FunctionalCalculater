@@ -15,8 +15,13 @@ public class Main {
         BiFunction<Integer, Integer, Integer> multiplication =
                 (a, b) -> a * b;
 
-        BiFunction<Integer, Integer, Integer> division =
-                (a, b) -> a / b;
+        BiFunction<Integer, Integer, Integer> division = (a, b) -> {
+            if (b == 0) {
+                System.out.println("Error: Division by zero is not allowed.");
+                return 0;
+            }
+            return a / b;
+        };
 
 
         int num1 = 10;
